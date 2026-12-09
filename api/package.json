@@ -1,0 +1,13 @@
+{
+  "name": "techstore-api",
+  "version": "1.0.0",
+  "description": "API REST del Lab 15-16: CRUD de productos para la app Flutter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node server.js --reset"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
